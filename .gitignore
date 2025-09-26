@@ -1,0 +1,36 @@
+﻿# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+yarn-debug.log*
+
+# Expo / React Native
+.expo/
+.expo-shared/
+web-build/
+android/
+ios/
+android-gradle-cache/
+gradle/
+build/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Editor settings
+.vscode/
+.idea/
+
+# TypeScript
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Misc
+dist/
+coverage/
+*.log
